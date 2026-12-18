@@ -1,0 +1,5 @@
+Customer_Segment,Segment_Name,Total_Customers,Average_Tenure,Average_Monthly_Charges,Actual_Churn_Rate,Predicted_Churn_Rate
+0,New_Low_Charge,1732,10.49,32.47,24.54,24.77
+1,Established_High_Charge,1952,58.75,93.02,15.62,13.42
+2,Short_Tenure_High_Charge,2204,14.81,81.22,49.18,75.5
+3,Established_Low_Charge,1155,54.12,34.03,4.76,0.43

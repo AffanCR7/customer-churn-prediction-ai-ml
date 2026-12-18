@@ -1,0 +1,7 @@
+﻿venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.log
+.DS_Store
+models/random_forest_pipeline.pkl
